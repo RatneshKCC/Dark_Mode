@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nova — Creative Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style11.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">Nova<span>.</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="toggle-track">
+        <span class="toggle-thumb"></span>
+      </span>
+      <span class="toggle-label" id="toggleLabel">Dark</span>
+    </button>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-bg-orb orb1"></div>
+    <div class="hero-bg-orb orb2"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Creative Studio · Est. 2026</p>
+      <h1 class="hero-title">We craft digital<br><em>experiences</em> that<br>leave a mark.</h1>
+      <p class="hero-desc">Nova is a boutique web studio blending sharp design with clean code — built for brands that refuse to be ordinary.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn btn-primary">See Our Work</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch →</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-box">
+        <div class="visual-line"></div>
+        <div class="visual-dot d1"></div>
+        <div class="visual-dot d2"></div>
+        <div class="visual-dot d3"></div>
+        <span class="visual-label">01 / Design System</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-sub">End-to-end digital craft.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card" style="--i:0">
+          <div class="card-num">01</div>
+          <div class="card-icon">◈</div>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that feel intuitive and look extraordinary — designed pixel by pixel.</p>
+        </div>
+        <div class="card" style="--i:1">
+          <div class="card-num">02</div>
+          <div class="card-icon">⬡</div>
+          <h3>Web Development</h3>
+          <p>Clean, performant code with semantic HTML, modular CSS, and vanilla JS.</p>
+        </div>
+        <div class="card" style="--i:2">
+          <div class="card-num">03</div>
+          <div class="card-icon">◎</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, palettes, and systems that give your brand a voice it owns.</p>
+        </div>
+        <div class="card" style="--i:3">
+          <div class="card-num">04</div>
+          <div class="card-icon">⬖</div>
+          <h3>Motion & Animation</h3>
+          <p>Purposeful motion that guides attention and makes interactions delightful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><span class="stat-num">48+</span><span class="stat-label">Projects Shipped</span></div>
+      <div class="stat"><span class="stat-num">12</span><span class="stat-label">Awards Won</span></div>
+      <div class="stat"><span class="stat-num">99%</span><span class="stat-label">Client Satisfaction</span></div>
+      <div class="stat"><span class="stat-num">5yr</span><span class="stat-label">In the Industry</span></div>
+    </div>
+  </section>
+
+
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-sub">A taste of what we've built.</p>
+      </div>
+      <div class="work-grid">
+        <div class="work-card wc1">
+          <div class="work-overlay">
+            <span class="work-tag">Branding · Web</span>
+            <h3>Aether Finance</h3>
+          </div>
+        </div>
+        <div class="work-card wc2">
+          <div class="work-overlay">
+            <span class="work-tag">Motion · UI</span>
+            <h3>Solstice App</h3>
+          </div>
+        </div>
+        <div class="work-card wc3">
+          <div class="work-overlay">
+            <span class="work-tag">E-Commerce</span>
+            <h3>Marble & Oak</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <h2 class="section-title">Start a Project</h2>
+      <p class="section-sub">Drop us a line — we respond within 24 hours.</p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text"  class="form-input" placeholder="Your Name"  required />
+          <input type="email" class="form-input" placeholder="Your Email" required />
+        </div>
+        <textarea class="form-input form-textarea" placeholder="Tell us about your project…" required></textarea>
+        <button type="submit" class="btn btn-primary btn-full">Send Message ✦</button>
+      </form>
+
+      <p class="form-success hidden" id="formSuccess">✓ Message sent! We'll be in touch soon.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">Nova<span>.</span></span>
+      <p class="footer-copy">© 2026 Nova Studio · All rights reserved</p>
+      <div class="footer-links">
+        <a href="#">Twitter</a>
+        <a href="#">Dribbble</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script11.js"></script>
+</body>
+</html>
